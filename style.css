@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: lightskyblue;
+    text-align: center;
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    height: 100vh;             
+    flex-direction: column;    
+}
+
+.container{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+    font-size: 8vmin;
+    /* color: darkred; */
+    background-color: whitesmoke;
+}
+
+ #reset-btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: red;
+    color: white;
+    border-radius: 1rem;
+    border: none;
+ }
+
+
+#msg{
+    color: rgb(1, 59, 1);
+    font-size: 5vmin;
+}
+
+
+.msg-container{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgba(0, 0, 0, 0.5); /* dark overlay */
+    z-index: 1000; /* 👈 ensures it comes above game */
+}
+
+.msg-box {
+    background-color: white;
+    padding: 2rem 3rem;
+    border-radius: 1rem;
+    text-align: center;
+    box-shadow: 0 0 2rem rgba(0,0,0,0.3);
+}
+
+
+
+.hide{
+    display: none;
+}
+
+#new-btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: rgb(29, 6, 160);
+    color: white;
+    border-radius: 1rem;
+    border: none;
+}
+
+
+.box.x {
+    color: darkgreen;
+}
+
+.box.o {
+    color: darkred;;
+}
+
+.win{
+    background-color: yellow;
+    color: black;
+}
+
+
